@@ -78,7 +78,7 @@
 //!
 //! // Use a board preset or configure manually
 //! let di = SpiInterface::new(spi, dc);
-//! let mut display = Builder::with_options(di, presets::esp32_2432s028r())
+//! let mut display = Builder::with_options(di, presets::skyrizz_e32())
 //!     .init(&mut reset, &mut delay)
 //!     .unwrap();
 //!

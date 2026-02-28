@@ -1,6 +1,6 @@
 [package]
 name = "sky-ili9341"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 authors = ["Riz"]
 description = "A high-performance, async-ready ILI9341 TFT display driver for embedded Rust"

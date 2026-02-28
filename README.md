@@ -47,13 +47,15 @@ Skip manual configuration for popular boards:
 ```rust
 use sky_ili9341::{Builder, SpiInterface, presets};
 
+// SkyRizz E32 Board (primary reference board)
 let di = SpiInterface::new(spi, dc);
-let mut display = Builder::with_options(di, presets::esp32_2432s028r())
+let mut display = Builder::with_options(di, presets::skyrizz_e32())
     .init(&mut reset, &mut delay)
     .unwrap();
 ```
 
 Available presets:
+- `skyrizz_e32()` — **SkyRizz E32 Board** 2.4" 240×320 (primary reference board)
 - `esp_wrover_kit()` — ESP-WROVER-KIT v4.1
 - `esp32_2432s028r()` — "Cheap Yellow Display" (CYD) 2.8"
 - `m5stack()` — M5Stack Core
@@ -99,6 +101,4 @@ Any chip with `embedded-hal` 1.0 SPI support:
 
 ## License
 
-Licensed under
-
-- [MIT License](LICENSE)
+Licensed under [MIT License](LICENSE).
